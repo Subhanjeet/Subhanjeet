@@ -8,7 +8,7 @@
 
 <br /><br />
 
-<a href="https://www.linkedin.com/in/subhanjeet/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/Subhanjeet?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" /></a>&nbsp;&nbsp;<a href="mailto:ssubhanjeet@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>&nbsp;&nbsp;<a href="https://instagram.com/subhanjeet_2278"><img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=818CF8" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/subhanjeet/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/Subhanjeet?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" /></a>&nbsp;&nbsp;<a href="mailto:ssubhanjeet@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
 
 <br /><br />
 
@@ -58,7 +58,7 @@ class Subhanjeet:
       Zero-engine desktop games built with Java Swing: Hangman, TicTacToe and JavaKBCQuiz.<br /><br />
       <b>Tech:</b><br />
       <code>Java</code> <code>Swing</code> <code>Graphics2D</code> <code>MySQL</code><br /><br />
-      <sub><a href="https://javaquize.vercel.app">Live Quiz</a> · <a href="https://github.com/Subhanjeet/miniProjects">Source</a></sub>
+      <sub><a href="https://github.com/Subhanjeet/miniProjects/releases/tag/hangman-v1.0">Hangman</a> · <a href="https://github.com/Subhanjeet/miniProjects/tree/main/TicTacToe#-demo">TicTacToe</a> · <a href="https://javaquize.vercel.app">Live Quiz</a> · <a href="https://github.com/Subhanjeet/miniProjects">Source</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>Logic Building &amp; DSA</h3>
