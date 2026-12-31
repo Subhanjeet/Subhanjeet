@@ -48,7 +48,7 @@ class Subhanjeet:
       Animated restaurant menu storefront with a dedicated admin portal and MySQL backend.<br /><br />
       <b>Tech:</b><br />
       <code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code><br /><br />
-      <sub><a href="https://subhanjeet-digital-menu.vercel.app/">Menu</a> · <a href="https://subhanjeet-admin-digital-menu.vercel.app">Admin</a> · <a href="https://github.com/Subhanjeet/Digital-Menu">Source</a></sub>
+      <sub><a href="https://subhanjeet-digitalmenu.vercel.app">Live Demo</a> · <a href="https://github.com/Subhanjeet/Digital-Menu">Source</a></sub>
     </td>
   </tr>
   <tr>
